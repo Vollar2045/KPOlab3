@@ -264,6 +264,7 @@
             Controls.Add(txtGrade1);
             Controls.Add(txtGroup);
             Controls.Add(txtName);
+            MinimumSize = new Size(800, 650);
             Name = "Form1";
             Text = "Form1";
             ResumeLayout(false);
